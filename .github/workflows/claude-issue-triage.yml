@@ -56,6 +56,12 @@ jobs:
             Escribe el diagnóstico EN ESPAÑOL, pensado para que un desarrollador pueda implementar
             la solución, con esta estructura:
 
+            El comentario debe estar en formato Markdown compatible con GitHub (GitHub Flavored
+            Markdown) para que se renderice correctamente: usa encabezados, listas, negritas,
+            `código en línea` y bloques de código con su lenguaje. Envía el cuerpo con saltos de
+            línea reales (no escribas `\n` literales), sin sangría inicial en las líneas y sin
+            envolver todo el comentario en un bloque de código.
+
             <!-- claude-triage -->
             ## 🔎 Diagnóstico automático
             **Tipo:** bug | mejora | pregunta | otro
